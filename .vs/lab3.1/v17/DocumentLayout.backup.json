@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Coding\\Student\\lab3.1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0506E7A1-E9EA-4C0A-8DD2-E9067D62AEF2}|lab3.1\\lab3.1.vcxproj|D:\\Coding\\Student\\lab3.1\\lab3.1\\lab3.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0506E7A1-E9EA-4C0A-8DD2-E9067D62AEF2}|lab3.1\\lab3.1.vcxproj|solutionrelative:lab3.1\\lab3.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab3.1.cpp",
+              "DocumentMoniker": "D:\\Coding\\Student\\lab3.1\\lab3.1\\lab3.1.cpp",
+              "RelativeDocumentMoniker": "lab3.1\\lab3.1.cpp",
+              "ToolTip": "D:\\Coding\\Student\\lab3.1\\lab3.1\\lab3.1.cpp",
+              "RelativeToolTip": "lab3.1\\lab3.1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-22T10:36:38.401Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
